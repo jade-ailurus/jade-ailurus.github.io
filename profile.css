@@ -62,7 +62,9 @@ h1, h2, h3, h4 { font-weight: 700; }
 .background-entry:last-child { margin-bottom: 0; }
 .degree-list { list-style: none; margin: 12px 0; padding: 0; }
 .degree-list li { margin: 6px 0; }
-.degree-list span { margin-left: 8px; white-space: nowrap; }
+.degree-with-note { display: grid; grid-template-columns: max-content minmax(0, 1fr); }
+.degree-with-note > span:first-child { white-space: pre; }
+.degree-with-note > span:last-child { overflow-wrap: anywhere; }
 .date { white-space: nowrap; }
 .cv-bullets { margin: 8px 0 0; padding-left: 22px; }
 .cv-bullets li { margin: 4px 0; }
